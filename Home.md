@@ -1,1 +1,1 @@
-Welcome to the arithmetic-statistics.github.io wiki!
+This will be the tentative home of the private BASC wiki.
