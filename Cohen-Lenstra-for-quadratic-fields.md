@@ -1,4 +1,4 @@
-As $K$ varies amongst the quadratic extensions of $\mathbb{Q}$, how does the class group $\text{Cl}\, K$ vary? Cohen and Lenstra gave a conjecture for how this group behaved, and in particular gave a conjectural distribution for its $p$-primary parts <sup>[CL]</sup>. 
+As $K$ varies amongst the quadratic extensions of $\mathbb{Q}$, how does the class group $\text{Cl } K$ vary? Cohen and Lenstra gave a conjecture for how this group behaved, and in particular gave a conjectural distribution for its $p$-primary parts <sup>[CL]</sup>. 
 
 The following is known:
 
