@@ -10,6 +10,5 @@ The following is known:
 
 
 ###### CL: 
-
 Cohen, H., Jr Lenstra, H.W.: Heuristics on Class Groups of Number Fields. In Number Theory, Noordwijkerhout 1983
 (Noordwijkerhout, 1983), Lecture Notes in Mathematics, vol. 1068, pp.33–62. Springer, Berlin (1984)
