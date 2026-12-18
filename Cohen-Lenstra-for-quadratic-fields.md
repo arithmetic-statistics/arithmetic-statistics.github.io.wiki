@@ -4,7 +4,7 @@ The following is known:
 
 * As $K/\mathbb{Q}$ varies amongst imaginary quadratic fields, the average size of $\text{Cl } K[3]$ is $2$. As it varies amongst real quadratic fields, the average size is $4/3$. <sup>[2](#2)</sup>
 
-* Recently, we've learned the average of $(\#\text{Cl } K[3])^2$ both in the complex <sup>[3](#3)</sup> and real <sup>[4](#4)</sup> cases. These agree with the heuristics.
+* Recently, we've learned the average of $(\text{\\#}\text{Cl } K[3])^2$ both in the complex <sup>[3](#3)</sup> and real <sup>[4](#4)</sup> cases. These agree with the heuristics.
 
 * We also know the average size of $\text{Cl } K[5]$ in the complex <sup>[3](#3)</sup> and real <sup>[5](#5)</sup> cases.
 
