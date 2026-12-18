@@ -8,6 +8,11 @@ The following is known:
 
 * We also know the average size of $\text{Cl } K[5]$ in the complex <sup>[3](#3)</sup> and real <sup>[5](#5)</sup> cases.
 
+Any additions to this list are welcome. The recent progress is yet to be parsed by anyone.
+
+## Discussion
+
+Do the counting methods for integral points on varieties introduced in these papers suggest any new general cases of [[Manin's conjecture]] that we can handle? - (A. Smith, 17 Dec).
 
 
 ## References
