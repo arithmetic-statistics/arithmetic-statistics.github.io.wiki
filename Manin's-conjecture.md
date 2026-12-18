@@ -1,0 +1,1 @@
+Can we count the rational points on a Fano variety?
